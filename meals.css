@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+    list-style: none;
+    text-decoration: none;
+}
+
+body {
+    background-color: #0c0c0c;
+    color: #ffffff;
+    min-height: 100vh;
+    padding-bottom: 60px;
+}
+
+/* الناف بار */
+.main-navbar {
+    background-color: #141414;
+    border-bottom: 1px solid #222222;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+}
+.brand-name { font-size: 24px; font-weight: 900; }
+.brand-name span { color: #ff6b00; }
+.nav-links ul { display: flex; gap: 30px; }
+.nav-links a { color: #aaaaaa; font-weight: 600; font-size: 16px; transition: color 0.3s; }
+.nav-links a:hover, .nav-links a.active { color: #ff6b00; }
+
+.btn-secondary {
+    background-color: transparent; border: 1px solid #3a3a3a; color: #bbbbbb; padding: 8px 16px;
+    font-size: 14px; font-weight: 700; border-radius: 6px; cursor: pointer; transition: all 0.3s;
+}
+.btn-secondary:hover { border-color: #ff6b00; color: #ff6b00; }
+
+/* الحاوية */
+.meals-container {
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto 0;
+}
+
+.meals-header { text-align: right; margin-bottom: 30px; }
+.meals-header h1 { font-size: 26px; font-weight: 900; }
+.plan-badge {
+    background-color: rgba(255, 107, 0, 0.1); color: #ff6b00; padding: 3px 12px;
+    border-radius: 20px; font-weight: 700; font-size: 14px; display: inline-block; margin-top: 5px;
+}
+
+/* التابات السريعة (تيك توك ستايل) */
+.tabs-switcher {
+    display: flex;
+    background-color: #141414;
+    border: 1px solid #222222;
+    border-radius: 10px;
+    padding: 6px;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.tab-btn {
+    flex: 1;
+    background-color: transparent;
+    border: none;
+    color: #888888;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tab-btn.active {
+    background-color: #ff6b00;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(255, 107, 0, 0.2);
+}
+
+/* كارت الوجبة الديناميكي المطور */
+.meal-dynamic-card {
+    background-color: #141414;
+    border: 1px solid #222222;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.meal-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #222222;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+.meal-card-header h2 { font-size: 22px; font-weight: 700; color: #ffffff; }
+.time-tag { background-color: #222222; color: #aaaaaa; padding: 4px 10px; border-radius: 6px; font-size: 12px; }
+
+.meal-body h3 { font-size: 16px; color: #ff6b00; margin-bottom: 15px; text-align: right; }
+.ingredients-list { text-align: right; margin-bottom: 35px; }
+.ingredients-list li {
+    font-size: 16px;
+    color: #dddddd;
+    margin-bottom: 10px;
+    padding-right: 15px;
+    position: relative;
+}
+.ingredients-list li::before {
+    content: "⚡";
+    position: absolute;
+    right: 0;
+    color: #ff6b00;
+    font-size: 12px;
+}
+
+/* شريط الماكروز السفلي للوجبة */
+.meals-display-zone {
+    min-height: 380px; /* ثبات الارتفاع لمنع اهتزاز الصفحة عند التنقل بين التابات */
+}
+
+.meal-macros-bar {
+    display: flex;
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    padding: 15px;
+    justify-content: space-around;
+    margin-bottom: 25px;
+    border-right: 4px solid #ff6b00;
+}
+.macro-item { font-size: 14px; color: #999999; }
+.macro-item .val { font-weight: 900; color: #ffffff; font-size: 16px; margin-right: 3px; }
+
+/* زرار البديل الاقتصادي النيون */
+.btn-eco {
+    width: 100%;
+    background-color: transparent;
+    border: 2px dashed #00cc66;
+    color: #00cc66;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s;
+}
+.btn-eco:hover {
+    background-color: rgba(0, 204, 102, 0.05);
+    border-style: solid;
+    transform: translateY(-2px);
+}
+
+/* فوتر الـ AI الجاي */
+.ai-generation-footer {
+    margin-top: 40px;
+    background-color: #141414;
+    border: 1px solid #222222;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+}
+.ai-generation-footer p { color: #888888; font-size: 14px; margin-bottom: 15px; }
+.btn-ai-magic {
+    background: linear-gradient(to right, #7928ca, #ff0080); color: white; border: none;
+    padding: 12px 30px; font-size: 15px; font-weight: 700; border-radius: 8px; cursor: pointer;
+    box-shadow: 0 4px 15px rgba(121, 40, 202, 0.3); transition: all 0.3s;
+}
+.btn-ai-magic:hover { transform: scale(1.02); box-shadow: 0 6px 20px rgba(121, 40, 202, 0.4); }
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(-360deg); }
+}

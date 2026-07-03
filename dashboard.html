@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitFuel Hub - لوحة التحكم الحيوية</title>
+    
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-navbar">
+        <div class="logo-zone">
+            <span class="brand-name">FitFuel<span>Hub</span></span>
+        </div>
+        <nav class="nav-links">
+            <ul>
+                <li><a href="dashboard.html" class="active">لوحة التحكم</a></li>
+                <li><a href="meals.html">الوجبات المخصصة</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <button id="btn-edit-profile" class="btn-secondary">تعديل البيانات ⚙️</button>
+            <button id="btn-logout" class="btn-logout">تسجيل الخروج</button>
+        </div>
+    </header>
+
+    <main class="dashboard-container">
+        
+        <div class="dashboard-header">
+            <h1>مرحباً بك في بروفايلك الرياضي 🏆</h1>
+            <p>حالتك الحالية: <span id="user-current-goal" class="goal-badge">جاري التحميل...</span></p>
+        </div>
+
+        <section class="metrics-grid">
+            
+            <div class="metric-card calories-card">
+                <div class="card-icon">🔥</div>
+                <h3>السعرات المستهدفة</h3>
+                <div class="card-value"><span id="cal-target">0</span> <span class="unit">سعرة / يوم</span></div>
+                <p class="card-desc">إجمالي الحرق الثابت وجسمك محتاج ده للوصول لهدفك.</p>
+            </div>
+
+            <div class="metric-card protein-card">
+                <div class="card-icon">🍗</div>
+                <h3>البروتين اليومي</h3>
+                <div class="card-value"><span id="protein-target">0</span> <span class="unit">جرام</span></div>
+                <p class="card-desc">مبني بدقة بناءً على وزنك الحالي ونوع جنسك لتأمين الاستشفاء.</p>
+            </div>
+
+            <div class="metric-card flexibility-card">
+                <div class="card-icon">🧠</div>
+                <h3>المرونة النفسية</h3>
+                <div class="card-value"><span id="flex-score">100%</span></div>
+                <p class="card-desc" id="flex-status">نظامك ملتزم ومثالي! مسموح لك بوجبة خفيفة خارج المنيو دون تأنيب ضمير.</p>
+            </div>
+
+        </section>
+
+        <section class="water-tracker-section">
+            <div class="water-header">
+                <h2>مُتابع الهيدريشن وشرب المياه لايف 💧</h2>
+                <p>هدفك اليومي: <span id="water-target">0</span> لتر من المياه النظيفة</p>
+            </div>
+
+            <div class="water-box-layout">
+                <div class="water-visual-container">
+                    <div class="big-bottle">
+                        <div id="water-wave-fill" class="water-wave"></div>
+                        <div class="percentage-display"><span id="water-progress-text">0%</span></div>
+                    </div>
+                </div>
+
+                <div class="water-controls">
+                    <p>اضغط لإضافة كوب مياه (250 مل):</p>
+                    <div class="cups-grid">
+                        <button class="cup-btn" data-amount="0.25">➕ كوب (250 مل)</button>
+                        <button class="cup-btn reset-water-btn" id="btn-reset-water">🔄 تصفير اليوم</button>
+                    </div>
+                    <div class="water-stats-summary">
+                        <p>ما تم شربه اليوم: <span id="water-consumed">0</span> لتر / <span id="water-total-needed">0</span> لتر</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="action-footer">
+            <button onclick="location.href='meals.html'" class="btn-next-step">الانتقال إلى وجباتي المخصصة الذكية ⬅️</button>
+        </div>
+
+    </main>
+
+    <script type="module" src="dashboard.js"></script>
+</body>
+</html>

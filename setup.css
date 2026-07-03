@@ -1,0 +1,110 @@
+body {
+    background-color: #0f0f12;
+    color: #ffffff;
+    font-family: 'Cairo', sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    direction: rtl;
+}
+
+.setup-container {
+    background-color: #16161a;
+    border-radius: 12px;
+    padding: 30px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+}
+
+.setup-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.setup-header .logo {
+    font-size: 18px;
+    color: #aaa;
+    margin-bottom: 5px;
+}
+
+.setup-header h1 {
+    font-size: 26px;
+    margin: 5px 0;
+    font-weight: 700;
+}
+
+.setup-header p {
+    font-size: 13px;
+    color: #777;
+    margin: 0;
+}
+
+.setup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group label {
+    font-size: 14px;
+    color: #ccc;
+    font-weight: bold;
+}
+
+.input-group input, 
+.input-group select {
+    background-color: #222227;
+    border: 1px solid #33333a;
+    border-radius: 6px;
+    color: #fff;
+    padding: 12px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 14px;
+    outline: none;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus, 
+.input-group select:focus {
+    border-color: #f60;
+}
+
+.btn-submit {
+    background-color: #f60;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 14px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    margin-top: 10px;
+}
+
+.btn-submit:hover {
+    background-color: #e55500;
+}
+
+.btn-submit:active {
+    transform: scale(0.98);
+}
+
+/* تأثير تم التعبئة تلقائياً */
+.auto-filled {
+    border-color: #00cc66 !important;
+    background-color: rgba(0, 204, 102, 0.02) !important;
+}

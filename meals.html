@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitFuel Hub - الوجبات المخصصة</title>
+    
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="meals.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-navbar">
+        <div class="logo-zone">
+            <span class="brand-name">FitFuel<span>Hub</span></span>
+        </div>
+        <nav class="nav-links">
+            <ul>
+                <li><a href="dashboard.html">لوحة التحكم</a></li>
+                <li><a href="meals.html" class="active">الوجبات المخصصة</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <button onclick="location.href='dashboard.html'" class="btn-secondary">العودة للرئيسية ↩️</button>
+        </div>
+    </header>
+
+    <main class="meals-container">
+        <div class="meals-header">
+            <h1>منيو التغذية الذكي الخاص بك 🍽️</h1>
+            <p>تم تصميم هذه الوجبات بناءً على هدفك: <span id="meal-plan-type" class="plan-badge">جاري الفحص...</span></p>
+        </div>
+
+        <div class="tabs-switcher">
+            <button class="tab-btn active" data-tab="breakfast">🍳 وجبة الإفطار</button>
+            <button class="tab-btn" data-tab="lunch">🍗 وجبة الغداء</button>
+            <button class="tab-btn" data-tab="dinner">🥛 وجبة العشاء</button>
+        </div>
+
+        <section class="meals-display-zone">
+            
+            <div class="meal-dynamic-card">
+                <div class="meal-card-header">
+                    <h2 id="meal-title">اسم الوجبة</h2>
+                    <span id="meal-time-tag" class="time-tag">صباحاً</span>
+                </div>
+                
+                <div class="meal-body">
+                    <h3>المكونات الأساسية بالجرامات:</h3>
+                    <ul id="meal-ingredients-list" class="ingredients-list"></ul>
+                </div>
+
+                <div class="meal-macros-bar">
+                    <div class="macro-item"><span class="label">السعرات:</span> <span id="m-cal" class="val">0</span> كالوري</div>
+                    <div class="macro-item"><span class="label">البروتين:</span> <span id="m-prot" class="val">0</span> جم</div>
+                    <div class="macro-item"><span class="label">الكارب:</span> <span id="m-carb" class="val">0</span> جم</div>
+                </div>
+
+                <div class="meal-actions">
+                    <button id="btn-economic-toggle" class="btn-eco">
+                        <span class="icon">💡</span> 
+                        <span class="text-btn">التحويل للبديل الاقتصادي الموفر</span>
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <div class="ai-generation-footer">
+            <h3>🤖 طباخ الـ AI الذكي (فصل من تلاجتك!)</h3>
+            <p>اكتب الأكل المتاح عندك في البيت حالياً، والذكاء الاصطناعي هيفصلك وجبة تخدم هدفك بالمللي!</p>
+            
+            <div class="ai-input-zone" style="margin-top: 15px; display: flex; gap: 10px; flex-direction: column;">
+                <textarea id="ai-user-fridge" placeholder="مثال: عندي 3 بيضات، علبة تونة، عيش بلدي، وخيار..." style="width: 100%; padding: 12px; border-radius: 8px; background: #222; color: #fff; border: 1px solid #333; font-family: 'Cairo'; resize: none; height: 80px;"></textarea>
+                <button id="btn-trigger-ai" class="btn-ai-magic">توليد الوجبة السحرية فوراً 🚀</button>
+            </div>
+
+            <div id="ai-response-box" class="ai-response" style="display: none; margin-top: 20px; padding: 15px; background: #1a1a1a; border-right: 4px solid #7928ca; border-radius: 6px; text-align: right; color: #ddd; font-size: 15px; line-height: 1.8;">
+                جاري تفكير الـ AI... 🤔
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="meals.js"></script>
+</body>
+</html>
